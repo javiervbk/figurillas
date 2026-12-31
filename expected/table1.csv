@@ -1,0 +1,7 @@
+row,corpus,query,total
+Photographs,23116,5780,28896
+Photographs with >=1 detection,22882,5737,28619
+Crops (detections),29607,7230,36837
+Inventory numbers,22848,5732,28570
+Crops with side <32 px,639,92,731
+Crops with catalog record,20529,5164,25693

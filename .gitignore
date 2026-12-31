@@ -1,0 +1,18 @@
+# Private material of the collection and everything derived from it
+data/*
+!data/README.md
+work/
+# Results that the scripts regenerate
+results/
+# Models: assets of the release
+models/*
+!models/README.md
+!models/SHA256SUMS
+# Python, Android and system files
+__pycache__/
+*.egg-info/
+.venv/
+experiments/e6_android/app/.gradle/
+experiments/e6_android/app/**/build/
+experiments/e6_android/app/local.properties
+.DS_Store

@@ -1,0 +1,9 @@
+encoder,input,p1,p1_low,p1_high,p5,p10
+dinov2_vitb14,unsegmented,0.6513,0.6051,0.6952,0.6212,0.6113
+dinov2_vitb14,u2netp,0.6721,0.6282,0.7159,0.6125,0.597
+clip_vitl14,unsegmented,0.5889,0.5404,0.6351,0.54,0.5139
+clip_vitl14,u2netp,0.5612,0.515,0.6074,0.5321,0.5111
+convnext_tiny,unsegmented,0.5727,0.5242,0.6189,0.5464,0.5305
+convnext_tiny,u2netp,0.5127,0.4665,0.5612,0.5344,0.524
+resnet50,unsegmented,0.5774,0.5312,0.6236,0.5229,0.503
+resnet50,u2netp,0.5035,0.455,0.5497,0.5192,0.5055

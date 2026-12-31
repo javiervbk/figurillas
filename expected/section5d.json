@@ -1,0 +1,156 @@
+{
+ "off_diagonal": {
+  "cells": 72,
+  "at_or_below_chance": 63,
+  "below_twice_chance": 67,
+  "median": 0.44,
+  "above_twice": [
+   [
+    "Smiling faces",
+    "Remojadas",
+    13.0
+   ],
+   [
+    "Smiling faces",
+    "Xochitécatl",
+    5.3
+   ],
+   [
+    "Remojadas",
+    "Smiling faces",
+    2.5
+   ],
+   [
+    "Chupícuaro",
+    "Tlatilco",
+    2.2
+   ],
+   [
+    "Teotihuacan",
+    "Xochitécatl",
+    2.2
+   ]
+  ]
+ },
+ "queries": {
+  "n": 997,
+  "inventory_numbers": 991,
+  "with_hit": 843,
+  "with_hit_pct": 84.6,
+  "without_hit": 154,
+  "teotihuacan_without_hit": 39,
+  "with_fewer_than_10": 6,
+  "also_in_e3": 20
+ },
+ "traditions": {
+  "Smiling faces": {
+   "p10_style": 0.325,
+   "p10_tradition": 0.575,
+   "lift_tradition": 4.6
+  },
+  "Remojadas": {
+   "p10_style": 0.155,
+   "p10_tradition": 0.435,
+   "lift_tradition": 3.5
+  },
+  "Chupícuaro": {
+   "p10_style": 0.297,
+   "p10_tradition": 0.559,
+   "lift_tradition": 2.0
+  },
+  "Colima": {
+   "p10_style": 0.405,
+   "p10_tradition": 0.701,
+   "lift_tradition": 2.5
+  },
+  "Jaina": {
+   "p10_style": 0.231,
+   "p10_tradition": 0.445,
+   "lift_tradition": 5.0
+  },
+  "Teotihuacan": {
+   "p10_style": 0.426,
+   "p10_tradition": 0.513,
+   "lift_tradition": 2.6
+  },
+  "Tlatilco": {
+   "p10_style": 0.28,
+   "p10_tradition": 0.333,
+   "lift_tradition": 1.7
+  },
+  "Xochitécatl": {
+   "p10_style": 0.49,
+   "p10_tradition": 0.635,
+   "lift_tradition": 3.2
+  },
+  "Mezcala": {
+   "p10_style": 0.34,
+   "p10_tradition": 0.424,
+   "lift_tradition": 5.3
+  }
+ },
+ "incomplete_records": {
+  "failures_without_culture_pct": 31.3,
+  "p10_without_empty_records": {
+   "Smiling faces": [
+    0.325,
+    0.325
+   ],
+   "Remojadas": [
+    0.155,
+    0.193
+   ],
+   "Chupícuaro": [
+    0.297,
+    0.331
+   ],
+   "Colima": [
+    0.405,
+    0.419
+   ],
+   "Jaina": [
+    0.231,
+    0.238
+   ],
+   "Teotihuacan": [
+    0.426,
+    0.449
+   ],
+   "Tlatilco": [
+    0.28,
+    0.329
+   ],
+   "Xochitécatl": [
+    0.49,
+    0.509
+   ],
+   "Mezcala": [
+    0.34,
+    0.368
+   ]
+  }
+ },
+ "small_crops": [
+  {
+   "minimum_side_px": 32,
+   "corpus_crops_discarded": 639,
+   "queries": 997,
+   "mean_p10_without_limit": 0.3647,
+   "mean_p10": 0.3653
+  },
+  {
+   "minimum_side_px": 64,
+   "corpus_crops_discarded": 3343,
+   "queries": 976,
+   "mean_p10_without_limit": 0.3667,
+   "mean_p10": 0.3697
+  }
+ ],
+ "small_crops_in_lists": {
+  "queries_below_32": 0,
+  "neighbors": 9938,
+  "neighbors_below_32": 26,
+  "pct": 0.26,
+  "small_from_photographs_with_3_or_more_pct": 96.2
+ }
+}

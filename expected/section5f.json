@@ -1,0 +1,127 @@
+{
+ "fastest_at_4_threads": 11,
+ "configurations": 13,
+ "speedup_1_to_4": [
+  2.04,
+  2.42
+ ],
+ "factor_4_threads": {
+  "median": 4.83,
+  "range": [
+   3.59,
+   6.49
+  ]
+ },
+ "factor_1_thread_median": 9.14,
+ "detection_plus_segmentation_ms": {
+  "320 px": 464.9,
+  "640 px": 612.4
+ },
+ "frames_per_second": {
+  "320 px": 18.7,
+  "640 px": 5.0
+ },
+ "fp16_against_fp32_at_640": {
+  "yolo26s": -7.2,
+  "yolo11s": -14.4,
+  "yolov8s": -26.4
+ },
+ "nnapi_not_supported": 9,
+ "parity_within_1e3": "48 of 56",
+ "temperature_c": [
+  24.1,
+  26.3
+ ],
+ "latency_fits": {
+  "yolo26s, device, 1 threads": {
+   "t0_ms": 5.96,
+   "kappa": 0.001,
+   "r2": 1.0,
+   "ratio_640_320": 3.83
+  },
+  "yolo11s, device, 1 threads": {
+   "t0_ms": 6.75,
+   "kappa": 0.00102,
+   "r2": 1.0,
+   "ratio_640_320": 3.81
+  },
+  "yolov8s, device, 1 threads": {
+   "t0_ms": 9.94,
+   "kappa": 0.00127,
+   "r2": 1.0,
+   "ratio_640_320": 3.79
+  },
+  "yolo26s, device, 2 threads": {
+   "t0_ms": 5.37,
+   "kappa": 0.000741,
+   "r2": 0.9995,
+   "ratio_640_320": 3.87
+  },
+  "yolo11s, device, 2 threads": {
+   "t0_ms": 6.63,
+   "kappa": 0.000753,
+   "r2": 0.9994,
+   "ratio_640_320": 3.83
+  },
+  "yolov8s, device, 2 threads": {
+   "t0_ms": 9.18,
+   "kappa": 0.000938,
+   "r2": 0.9989,
+   "ratio_640_320": 3.83
+  },
+  "yolo26s, device, 4 threads": {
+   "t0_ms": 2.99,
+   "kappa": 0.000481,
+   "r2": 0.9995,
+   "ratio_640_320": 3.77
+  },
+  "yolo11s, device, 4 threads": {
+   "t0_ms": 2.2,
+   "kappa": 0.000495,
+   "r2": 0.9988,
+   "ratio_640_320": 3.77
+  },
+  "yolov8s, device, 4 threads": {
+   "t0_ms": 3.62,
+   "kappa": 0.000606,
+   "r2": 0.9995,
+   "ratio_640_320": 3.77
+  },
+  "yolo26s, device, 8 threads": {
+   "t0_ms": 19.91,
+   "kappa": 0.000512,
+   "r2": 0.9995,
+   "ratio_640_320": 3.21
+  },
+  "yolo11s, device, 8 threads": {
+   "t0_ms": 21.29,
+   "kappa": 0.000517,
+   "r2": 0.9996,
+   "ratio_640_320": 3.18
+  },
+  "yolov8s, device, 8 threads": {
+   "t0_ms": 22.85,
+   "kappa": 0.000656,
+   "r2": 0.998,
+   "ratio_640_320": 3.33
+  },
+  "yolo11s, desktop": {
+   "t0_ms": 0.37,
+   "kappa": 0.000114,
+   "r2": 1.0,
+   "ratio_640_320": 3.92
+  },
+  "yolo26s, desktop": {
+   "t0_ms": 0.98,
+   "kappa": 0.000109,
+   "r2": 1.0,
+   "ratio_640_320": 3.77
+  },
+  "yolov8s, desktop": {
+   "t0_ms": 1.38,
+   "kappa": 0.000124,
+   "r2": 0.9988,
+   "ratio_640_320": 3.8
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "neighbor_pairs_found": 150981,
+ "neighbor_pairs": 148419,
+ "median_f_neighbors": 0.307,
+ "neighbors_with_cosine_above_075_pct": 75.4,
+ "random": {
+  "pairs": 10000,
+  "median": 0.224,
+  "fewer_than_4_correspondences": 260,
+  "p95": {
+   "value": 0.4,
+   "interval": [
+    0.395,
+    0.405
+   ],
+   "order_statistics": [
+    9457,
+    9543
+   ],
+   "neighbors_above_pct": 23.4,
+   "neighbors_above_interval": [
+    22.5,
+    24.6
+   ],
+   "without_pairs_below_4": 0.4,
+   "with_at_least_30": 0.396
+  },
+  "p99": {
+   "value": 0.5,
+   "interval": [
+    0.5,
+    0.517
+   ],
+   "order_statistics": [
+    9880,
+    9920
+   ],
+   "neighbors_above_pct": 8.0,
+   "neighbors_above_interval": [
+    6.7,
+    8.0
+   ],
+   "without_pairs_below_4": 0.5,
+   "with_at_least_30": 0.488
+  }
+ },
+ "similarity_conditioned": {
+  "pairs": 10000,
+  "median": 0.25,
+  "fewer_than_4_correspondences": 118,
+  "p95": {
+   "value": 0.444,
+   "interval": [
+    0.44,
+    0.452
+   ],
+   "order_statistics": [
+    9457,
+    9543
+   ],
+   "neighbors_above_pct": 15.0,
+   "neighbors_above_interval": [
+    14.0,
+    15.8
+   ],
+   "without_pairs_below_4": 0.446,
+   "with_at_least_30": 0.442
+  },
+  "p99": {
+   "value": 0.542,
+   "interval": [
+    0.532,
+    0.556
+   ],
+   "order_statistics": [
+    9880,
+    9920
+   ],
+   "neighbors_above_pct": 5.0,
+   "neighbors_above_interval": [
+    4.2,
+    5.6
+   ],
+   "without_pairs_below_4": 0.542,
+   "with_at_least_30": 0.54
+  }
+ },
+ "neighbors_by_cosine": [
+  {
+   "cosine": [
+    0.7,
+    0.75
+   ],
+   "pairs": 36491,
+   "median_f": 0.258,
+   "above_p95_pct": 7.2,
+   "above_p95_interval": [
+    6.6,
+    7.7
+   ]
+  },
+  {
+   "cosine": [
+    0.75,
+    0.8
+   ],
+   "pairs": 47020,
+   "median_f": 0.298,
+   "above_p95_pct": 13.0,
+   "above_p95_interval": [
+    12.0,
+    13.8
+   ]
+  },
+  {
+   "cosine": [
+    0.8,
+    0.85
+   ],
+   "pairs": 44564,
+   "median_f": 0.333,
+   "above_p95_pct": 18.6,
+   "above_p95_interval": [
+    17.4,
+    19.6
+   ]
+  },
+  {
+   "cosine": [
+    0.85,
+    0.9
+   ],
+   "pairs": 18938,
+   "median_f": 0.356,
+   "above_p95_pct": 22.9,
+   "above_p95_interval": [
+    21.4,
+    23.9
+   ]
+  },
+  {
+   "cosine": [
+    0.9,
+    1.0
+   ],
+   "pairs": 1406,
+   "median_f": 0.477,
+   "above_p95_pct": 58.7,
+   "above_p95_interval": [
+    56.8,
+    60.0
+   ]
+  }
+ ],
+ "binomial_test_on_the_reference_set": {
+  "pooled_rate": 0.2709,
+  "below_005_pct": 15.3,
+  "below_001_pct": 9.7
+ }
+}

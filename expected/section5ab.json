@@ -1,0 +1,188 @@
+{
+ "test_accuracy": [
+  {
+   "model": "yolov8s",
+   "input_px": 320,
+   "precision": 0.961,
+   "recall": 0.9367,
+   "map50": 0.9547,
+   "map50_95": 0.8578
+  },
+  {
+   "model": "yolov8s",
+   "input_px": 480,
+   "precision": 0.987,
+   "recall": 0.9594,
+   "map50": 0.9635,
+   "map50_95": 0.8894
+  },
+  {
+   "model": "yolov8s",
+   "input_px": 640,
+   "precision": 0.9743,
+   "recall": 0.9614,
+   "map50": 0.965,
+   "map50_95": 0.8803
+  },
+  {
+   "model": "yolo11s",
+   "input_px": 320,
+   "precision": 0.8988,
+   "recall": 0.9114,
+   "map50": 0.9471,
+   "map50_95": 0.8565
+  },
+  {
+   "model": "yolo11s",
+   "input_px": 480,
+   "precision": 0.9865,
+   "recall": 0.962,
+   "map50": 0.9623,
+   "map50_95": 0.8596
+  },
+  {
+   "model": "yolo11s",
+   "input_px": 640,
+   "precision": 0.9862,
+   "recall": 0.962,
+   "map50": 0.9609,
+   "map50_95": 0.8657
+  },
+  {
+   "model": "yolo26s",
+   "input_px": 320,
+   "precision": 0.9469,
+   "recall": 0.9114,
+   "map50": 0.9481,
+   "map50_95": 0.8359
+  },
+  {
+   "model": "yolo26s",
+   "input_px": 480,
+   "precision": 0.9619,
+   "recall": 0.9598,
+   "map50": 0.9641,
+   "map50_95": 0.8404
+  },
+  {
+   "model": "yolo26s",
+   "input_px": 640,
+   "precision": 0.9731,
+   "recall": 0.9494,
+   "map50": 0.9681,
+   "map50_95": 0.8774
+  }
+ ],
+ "operating_point": {
+  "photographs": 60,
+  "annotated": 79,
+  "detections": 75,
+  "matches": 74,
+  "precision": 0.987,
+  "recall": 0.937
+ },
+ "fp16_export": {
+  "yolov8s": {
+   "size_ratio": 0.501,
+   "map50_95_change": -0.0003
+  },
+  "yolo11s": {
+   "size_ratio": 0.501,
+   "map50_95_change": 0.0007
+  },
+  "yolo26s": {
+   "size_ratio": 0.502,
+   "map50_95_change": -0.0002
+  }
+ },
+ "segmenter_cost": [
+  {
+   "segmenter": "BiRefNet",
+   "rembg_id": "birefnet-general",
+   "size_mb": 972.7,
+   "load_s": 2.9,
+   "cpu_ms_per_image": 9582.5
+  },
+  {
+   "segmenter": "U2-Net",
+   "rembg_id": "u2net",
+   "size_mb": 176.0,
+   "load_s": 1.0,
+   "cpu_ms_per_image": 311.1
+  },
+  {
+   "segmenter": "IS-Net",
+   "rembg_id": "isnet-general-use",
+   "size_mb": 178.6,
+   "load_s": 21.5,
+   "cpu_ms_per_image": 787.3
+  },
+  {
+   "segmenter": "BiRefNet-lite",
+   "rembg_id": "birefnet-general-lite",
+   "size_mb": 224.0,
+   "load_s": 14.5,
+   "cpu_ms_per_image": 6138.6
+  },
+  {
+   "segmenter": "U2-Netp",
+   "rembg_id": "u2netp",
+   "size_mb": 4.6,
+   "load_s": 0.2,
+   "cpu_ms_per_image": 149.4
+  }
+ ],
+ "mask_agreement": {
+  "crops": 460,
+  "mean_iou_per_pair": {
+   "iou_u2netp_isnet": 0.916,
+   "iou_u2netp_birefnet": 0.933,
+   "iou_isnet_birefnet": 0.92
+  },
+  "median_of_the_mean": 0.962,
+  "share_at_least_090_pct": 78.7,
+  "crops_with_side_at_least_150": 218
+ },
+ "figure_4": [
+  {
+   "crop": "b052",
+   "fg_u2netp": 0.435,
+   "fg_isnet": 0.573,
+   "fg_birefnet": 0.631,
+   "figure_4": "disagreement",
+   "mean_iou": 0.781
+  },
+  {
+   "crop": "b140",
+   "fg_u2netp": 0.21,
+   "fg_isnet": 0.377,
+   "fg_birefnet": 0.355,
+   "figure_4": "disagreement",
+   "mean_iou": 0.675
+  },
+  {
+   "crop": "b167",
+   "fg_u2netp": 0.385,
+   "fg_isnet": 0.415,
+   "fg_birefnet": 0.078,
+   "figure_4": "disagreement",
+   "mean_iou": 0.438
+  },
+  {
+   "crop": "b425",
+   "fg_u2netp": 0.542,
+   "fg_isnet": 0.536,
+   "fg_birefnet": 0.514,
+   "figure_4": "typical",
+   "mean_iou": 0.962
+  },
+  {
+   "crop": "b441",
+   "fg_u2netp": 0.415,
+   "fg_isnet": 0.414,
+   "fg_birefnet": 0.429,
+   "figure_4": "typical",
+   "mean_iou": 0.961
+  }
+ ]
+}

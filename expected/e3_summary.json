@@ -1,0 +1,8 @@
+{
+ "figurines": 460,
+ "with_counterpart": 433,
+ "median_iou": 0.944,
+ "other": 40,
+ "other_with_counterpart": 0,
+ "fragments_to_complete_pct": 46.7
+}

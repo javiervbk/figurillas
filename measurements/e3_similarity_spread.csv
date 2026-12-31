@@ -1,0 +1,17 @@
+encoder,input,mean_cosine,sd_cosine,mean_same_category,mean_different_category,standardized_margin
+dinov2_vitb14,unsegmented,0.4111,0.1483,0.4826,0.3812,0.684
+dinov2_vitb14,u2netp,0.4043,0.153,0.4781,0.3734,0.6844
+dinov2_vitb14,isnet,0.4005,0.1568,0.4754,0.3692,0.6771
+dinov2_vitb14,birefnet,0.4248,0.1514,0.5009,0.393,0.7124
+clip_vitl14,unsegmented,0.7388,0.0825,0.765,0.7279,0.4494
+clip_vitl14,u2netp,0.7678,0.0749,0.7931,0.7573,0.4777
+clip_vitl14,isnet,0.7634,0.0783,0.7894,0.7526,0.4702
+clip_vitl14,birefnet,0.7659,0.0775,0.7926,0.7548,0.4871
+convnext_tiny,unsegmented,0.2661,0.1343,0.3069,0.249,0.4312
+convnext_tiny,u2netp,0.2945,0.1348,0.3337,0.2781,0.4118
+convnext_tiny,isnet,0.2908,0.1364,0.331,0.274,0.4179
+convnext_tiny,birefnet,0.3028,0.1354,0.3439,0.2857,0.4297
+resnet50,unsegmented,0.4747,0.1075,0.5037,0.4626,0.3817
+resnet50,u2netp,0.4903,0.1049,0.5217,0.4771,0.4253
+resnet50,isnet,0.4881,0.107,0.5218,0.474,0.4469
+resnet50,birefnet,0.5019,0.1025,0.5348,0.4881,0.4556

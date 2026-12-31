@@ -1,0 +1,7 @@
+category,size,mean
+anthropomorphic_complete,204,0.799
+anthropomorphic_fragment,107,0.4299
+head_or_face,88,0.8182
+indeterminate,21,0.1905
+vessel,3,0.0
+zoomorphic,37,0.3243

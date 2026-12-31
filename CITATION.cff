@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this code or these measurements, please cite the paper.
+title: "Explainable visual similarity retrieval of Mesoamerican archaeological figurines: code, models and measurements"
+type: software
+version: 2.0.0
+date-released: 2026-12-30
+license: AGPL-3.0-only
+repository-code: https://github.com/javiervbk/figurillas
+authors: &authors
+  - given-names: Javier
+    family-names: Villalobos Badillo
+    affiliation: "Escuela Superior de Cómputo, Instituto Politécnico Nacional"
+    orcid: https://orcid.org/0009-0002-9825-0122
+  - given-names: Rodolfo
+    family-names: Romero-Herrera
+    affiliation: "Escuela Superior de Cómputo, Instituto Politécnico Nacional"
+    orcid: https://orcid.org/0000-0001-9473-8927
+  - given-names: Idalia
+    family-names: Maldonado Castillo
+    affiliation: "Escuela Superior de Cómputo, Instituto Politécnico Nacional"
+    orcid: https://orcid.org/0000-0002-2594-1945
+preferred-citation:
+  type: article
+  title: "Explainable Visual Similarity Retrieval of Mesoamerican Archaeological Figurines Using Self-Supervised Vision Transformers"
+  journal: IEEE Latin America Transactions
+  status: submitted
+  authors: *authors

@@ -1,0 +1,27 @@
+{
+ "unit": "ms",
+ "order": [
+  "median",
+  "p25",
+  "p75"
+ ],
+ "encoder": "DINOv2 ViT-B/14, 518 px, batch 1",
+ "cpu_4_threads": [
+  182.6,
+  180.5,
+  185.8
+ ],
+ "gpu_mps": [
+  121.8,
+  120.3,
+  123.5
+ ],
+ "exhaustive_search": [
+  0.6,
+  0.6,
+  0.7
+ ],
+ "parameters_millions": 86.6,
+ "torch": "2.10.0",
+ "machine": "Apple M4 Pro"
+}
